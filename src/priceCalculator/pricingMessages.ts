@@ -313,6 +313,11 @@ export class PricingMessages {
       this.notes.push('color wheel');
     }
 
+    if (this.options.school === 'QC Makeup Academy' && this.now.getTime() >= Date.UTC(2026, 10, 28, 8) && this.now.getTime() < Date.UTC(2026, 12, 5, 8)) {
+      this.disclaimers.push('You\'ll receive bonus lashes in your makeup kit');
+      this.notes.push('bonus lashes');
+    }
+
     if (this.promoCode === 'HALLOWEEN26') {
       switch (this.options.school) {
         case 'QC Design School':
